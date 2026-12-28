@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
 
+// Tailwind is applied through PostCSS (postcss.config.mjs) and src/styles/global.css,
+// because the old @astrojs/tailwind integration does not support Astro 7.
 export default defineConfig({
-  integrations: [tailwind()],
   site: 'https://humanapprovedai.com',
 });
